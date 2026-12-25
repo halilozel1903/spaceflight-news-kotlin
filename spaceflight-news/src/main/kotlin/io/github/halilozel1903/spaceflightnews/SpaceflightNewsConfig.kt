@@ -22,7 +22,7 @@ public class SpaceflightNewsConfig internal constructor() {
     public var transport: SpaceflightNewsTransport? = null
 
     /** Sent with every request. */
-    public var userAgent: String = "spaceflight-news-kotlin/1.0.0 (+https://github.com/halilozel1903/spaceflight-news-kotlin)"
+    public var userAgent: String = "spaceflight-news-kotlin/1.1.0 (+https://github.com/halilozel1903/spaceflight-news-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 30_000
