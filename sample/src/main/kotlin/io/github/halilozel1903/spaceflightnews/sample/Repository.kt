@@ -75,7 +75,7 @@ object Repositories {
     private fun client(retries: Int, timeoutMillis: Long) = SpaceflightNewsClient {
         // Shares OkHttp with Coil.
         engine = OkHttp.create()
-        userAgent = "spaceflight-news-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/spaceflight-news-kotlin)"
+        userAgent = "spaceflight-news-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/spaceflight-news-kotlin)"
         this.retries = retries
         requestTimeoutMillis = timeoutMillis
     }

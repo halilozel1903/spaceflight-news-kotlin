@@ -59,7 +59,7 @@ class MainActivity : ComponentActivity() {
                 .addInterceptor { chain ->
                     chain.proceed(
                         chain.request().newBuilder()
-                            .header("User-Agent", "spaceflight-news-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/spaceflight-news-kotlin)")
+                            .header("User-Agent", "spaceflight-news-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/spaceflight-news-kotlin)")
                             .build(),
                     )
                 }
